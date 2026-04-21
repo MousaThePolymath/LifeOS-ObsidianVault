@@ -1,0 +1,35 @@
+{
+	"nodes":[
+		{"id":"2f720bb5e5055fdb","type":"group","x":-1060,"y":-360,"width":1360,"height":415,"label":"Preparation"},
+		{"id":"d32ff97354b48f25","type":"group","x":-1080,"y":160,"width":919,"height":405,"label":"Branding and Presence"},
+		{"id":"3a0dcd61d9da4ffe","type":"text","text":"# Preparation","x":-1040,"y":-175,"width":240,"height":50},
+		{"id":"ba919a74af7b698c","type":"text","text":"# English","x":-500,"y":-340,"width":131,"height":60},
+		{"id":"02886ff34b733515","type":"text","text":"# Career Study Tracker","x":-500,"y":-250,"width":405,"height":50},
+		{"id":"802e0cf6762ae5e4","type":"text","text":"# Hunting a Job","x":-500,"y":-100,"width":250,"height":60},
+		{"id":"cd36784396bc3fda","type":"text","text":"# List Of CURRENT Sources","x":-500,"y":-15,"width":360,"height":50},
+		{"id":"9bee523211aef197","type":"text","text":"# CV Managment","x":-60,"y":-200,"width":290,"height":60},
+		{"id":"011c5e42744ea8ff","type":"text","text":"# Interview Skills","x":-60,"y":-120,"width":250,"height":60},
+		{"id":"7ab17e7dbf6dff80","type":"text","text":"# Job Tracking Board","x":-60,"y":-40,"width":340,"height":50},
+		{"id":"e863e3d2edc88502","type":"text","text":"# Skill Radar","x":-500,"y":-185,"width":171,"height":60},
+		{"id":"63b2cc5552c95dae","type":"text","text":"# Certification Management","x":-1060,"y":180,"width":394,"height":60},
+		{"id":"33b9da205e13ad61","type":"text","text":"# Branding and Presence","x":-500,"y":185,"width":319,"height":55},
+		{"id":"b9ec59bb460cf664","type":"text","text":"# Profile Management","x":-1006,"y":285,"width":340,"height":60},
+		{"id":"6be332f30f61eb6d","type":"text","text":"# The Portfolio","x":-916,"y":386,"width":250,"height":60},
+		{"id":"af45134a6b72ab23","type":"text","text":"# Content Creation","x":-916,"y":485,"width":250,"height":60},
+		{"id":"1ef4951ad901b1d3","type":"text","text":"# Work","x":-1060,"y":680,"width":110,"height":60}
+	],
+	"edges":[
+		{"id":"aaa53816e2c5681f","fromNode":"3a0dcd61d9da4ffe","fromSide":"right","toNode":"02886ff34b733515","toSide":"left"},
+		{"id":"75b60f4b20e7464d","fromNode":"802e0cf6762ae5e4","fromSide":"right","toNode":"9bee523211aef197","toSide":"left"},
+		{"id":"59d0306b9a4ad5a5","fromNode":"802e0cf6762ae5e4","fromSide":"right","toNode":"011c5e42744ea8ff","toSide":"left"},
+		{"id":"c7e2a4e6c5e4621c","fromNode":"802e0cf6762ae5e4","fromSide":"right","toNode":"7ab17e7dbf6dff80","toSide":"left"},
+		{"id":"a7d00b4cc0116952","fromNode":"3a0dcd61d9da4ffe","fromSide":"right","toNode":"802e0cf6762ae5e4","toSide":"left"},
+		{"id":"e26c59bef8db45b3","fromNode":"33b9da205e13ad61","fromSide":"left","toNode":"63b2cc5552c95dae","toSide":"right"},
+		{"id":"77ac00362180cf5f","fromNode":"33b9da205e13ad61","fromSide":"left","toNode":"b9ec59bb460cf664","toSide":"right"},
+		{"id":"c946032c86e40162","fromNode":"33b9da205e13ad61","fromSide":"left","toNode":"6be332f30f61eb6d","toSide":"right"},
+		{"id":"04c0204b31c7ec5a","fromNode":"33b9da205e13ad61","fromSide":"left","toNode":"af45134a6b72ab23","toSide":"right"},
+		{"id":"133509ba4f1c9509","fromNode":"3a0dcd61d9da4ffe","fromSide":"right","toNode":"ba919a74af7b698c","toSide":"left"},
+		{"id":"37a72c5b87593818","fromNode":"3a0dcd61d9da4ffe","fromSide":"right","toNode":"e863e3d2edc88502","toSide":"left"},
+		{"id":"2ab5fd3221f0fb65","fromNode":"3a0dcd61d9da4ffe","fromSide":"right","toNode":"cd36784396bc3fda","toSide":"left"}
+	]
+}

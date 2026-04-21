@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"ea1b4510cc66232a","type":"text","text":"# Inbody Track System","x":-1540,"y":-4000,"width":292,"height":60},
+		{"id":"8c33a07938ae0250","type":"text","text":"# Medical Test System","x":-1540,"y":-3920,"width":284,"height":60},
+		{"id":"f3c37e939747d5c2","type":"text","text":"# Supplements System","x":-1540,"y":-3840,"width":292,"height":60},
+		{"id":"ed8cc7b4a138c481","x":-1180,"y":-4000,"width":289,"height":60,"type":"text","text":"# Push up as Week no."},
+		{"id":"b05405e4f17bd199","x":-1180,"y":-3920,"width":209,"height":60,"type":"text","text":"# Inbody Check"},
+		{"id":"913463f0efe85d03","x":-1180,"y":-3840,"width":149,"height":60,"type":"text","text":"# Vacuum"}
+	],
+	"edges":[]
+}

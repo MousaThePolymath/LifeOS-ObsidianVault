@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"47673cc9ab5753e0","type":"text","text":"# Inner Way","x":-760,"y":-70,"width":250,"height":60},
+		{"id":"062e12f7b98bb88a","type":"text","text":"# The Pursuit of Great Mystery Spirt","x":-760,"y":50,"width":466,"height":60},
+		{"id":"01483c545b3660d7","type":"text","text":"# The 12 Steps of  Redemption","x":-760,"y":-280,"width":390,"height":60},
+		{"id":"2a638718d92f5fbd","type":"text","text":"# The Sacrament of Confession","x":-99,"y":-10,"width":422,"height":60},
+		{"id":"8c91799f4d921b3e","type":"text","text":"# the Un-Christo Mystical Sprituality","x":-99,"y":110,"width":502,"height":60},
+		{"id":"e969f608bb5c17e7","type":"text","text":"# The Spiritual Realm Definitions and Rituals","x":-99,"y":-130,"width":600,"height":60},
+		{"id":"019c52021cf71553","type":"text","text":"# The enlightment of the Death","x":-760,"y":170,"width":435,"height":60},
+		{"id":"5fd6acce353fd193","type":"text","text":"# Spiritual Routine","x":-760,"y":-190,"width":250,"height":60},
+		{"id":"7387e5211e3f0c6e","type":"text","text":"# The Book of Testimony","x":-84,"y":-330,"width":317,"height":50},
+		{"id":"23da790f8f082be5","type":"text","text":"# Sabbath Reading","x":376,"y":-380,"width":250,"height":60},
+		{"id":"280bcd67b4023ce2","type":"text","text":"# Sabbath Prayer","x":376,"y":-290,"width":250,"height":60},
+		{"id":"829db4a3ddb6b46b","x":-760,"y":-390,"width":390,"height":60,"type":"file","file":"Sacraments Log.md"}
+	],
+	"edges":[
+		{"id":"f7acc39d290c1d1c","fromNode":"7387e5211e3f0c6e","fromSide":"right","toNode":"23da790f8f082be5","toSide":"left"},
+		{"id":"104740317a512458","fromNode":"7387e5211e3f0c6e","fromSide":"right","toNode":"280bcd67b4023ce2","toSide":"left"}
+	]
+}

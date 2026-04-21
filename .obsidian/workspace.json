@@ -1,0 +1,256 @@
+{
+  "main": {
+    "id": "a143f9032a8f0081",
+    "type": "split",
+    "children": [
+      {
+        "id": "8c6c6176adc4859d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ff95ca50f300f1aa",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "CANVAS/PSYCHO.canvas",
+                "viewState": {
+                  "x": -1006.8699186991869,
+                  "y": 1445.7409067608621,
+                  "zoom": 0.11111116536458313
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "PSYCHO"
+            }
+          },
+          {
+            "id": "a1b76faf91241af3",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "CANVAS/MAINTENANCE.canvas",
+                "viewState": {
+                  "x": -175,
+                  "y": -50,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "MAINTENANCE"
+            }
+          },
+          {
+            "id": "2e182394f4097061",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "CANVAS/PROFESSIONAL.canvas",
+                "viewState": {
+                  "x": -390,
+                  "y": 162.5,
+                  "zoom": -0.6393137446577839
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "PROFESSIONAL"
+            }
+          },
+          {
+            "id": "475f876950457f3b",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "CANVAS/MAINTENANCE.canvas",
+                "viewState": {
+                  "x": -344.47981960796767,
+                  "y": -304.96989675767105,
+                  "zoom": -0.8888865635319066
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "MAINTENANCE"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e7c509ed052a8ade",
+    "type": "split",
+    "children": [
+      {
+        "id": "3f156fb14b28ff9f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2998d2cab4f2c4ec",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ae021c9e8d913559",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2b7dcbcb748f2818",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a8c315d13201694c",
+    "type": "split",
+    "children": [
+      {
+        "id": "44a5e6c5353230aa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b92d363f9e4d8822",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "CANVAS/PSYCHO.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for PSYCHO"
+            }
+          },
+          {
+            "id": "104149f9be5ba0fb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "0a3a0ce1267e01b4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ab0b24f054eb9b9f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "ff95ca50f300f1aa",
+  "lastOpenFiles": [
+    "Green Paper - 120 NoFap.md",
+    "Sacraments Log.md",
+    "CANVAS/SPIRT.canvas",
+    "PSYCHO/Mini-Cycle Sheet.md",
+    "PSYCHO/Hocky Curve.md",
+    "PSYCHO/120 No-fap Chart.md",
+    "sero scriptum.md",
+    "Applications and Platforms.md",
+    "CANVAS/MAINTENANCE.canvas",
+    "CANVAS/PROFESSIONAL.canvas",
+    "CANVAS/PSYCHO.canvas",
+    "CANVAS/Main Canva.canvas",
+    "CANVAS/PHISQUE.canvas",
+    "Welcome.md",
+    "TickTick.md",
+    "Raindrop.md",
+    "Pasted image 20260418192709.png",
+    "Pasted image 20260418192118.png",
+    "Pasted image 20260110011046.png",
+    "Bitwarden.md",
+    "Pasted image 20260418192800.png",
+    "Pasted image 20260418192732.png",
+    "Quadruplex Map.md",
+    "Pasted image 20260418192137.png",
+    "Pasted image 20260418192055.png",
+    "desktop.ini",
+    "List of Ideas.md",
+    "CANVAS",
+    "Untitled.base"
+  ]
+}
